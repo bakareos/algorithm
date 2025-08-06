@@ -1,0 +1,26 @@
+//Algorithm Count_Characters_Words_And_Vowels
+ 
+//Initialize counters
+  length:= 0;         // initialize total number of characters
+  words:= 1;          // initialize number of words in the sentence
+  vowels:= 0;         // initialize Vowel counter
+
+Input "Enter a sentence ending with a period (.):"
+
+Repeat
+    Read character ch;
+
+    length:= length + 1;
+
+    IF ch in [a, e, i, o, u, A, E, I, O, U]
+        vowels:= vowels + 1;
+
+    If ch:= " "
+        words:= words + 1;
+
+Until ch = "."
+
+print results:
+    consol.log(length);
+    console.log(words);
+    console.log(vowels);
